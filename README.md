@@ -1,6 +1,6 @@
 # AVPE Evolution para PS Vita
 
-> **Estado: preparación privada de la v1.0.** Todavía no hay descarga pública autorizada. El kit de reenlazado ha superado una prueba funcional en PS Vita (8.365 fotogramas, salida limpia, audio confirmado por Zeus). Quedan pendientes la aprobación de las imágenes, la revisión de derechos y la prueba de la VPK pública final.
+> **Estado: preparación privada de la v1.0.** La candidata con las nuevas imágenes ha superado una prueba funcional ampliada en PS Vita: 52.935 fotogramas, unos 29 minutos, ambas campañas representadas, selector 30/60, 27 escrituras de partida correctas y cierre limpio. El kit de reenlazado también ha superado sus pruebas funcionales. No hay descarga pública autorizada todavía; la revisión de derechos y la autorización final de lanzamiento siguen pendientes.
 
 **Versión 1.0 · Port de Zeus** · [English](en/README.md)
 

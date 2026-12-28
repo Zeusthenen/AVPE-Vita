@@ -1,6 +1,6 @@
 # AVPE Evolution for PS Vita
 
-> **Status: private v1.0 release preparation.** No public download has been authorised yet. The relink kit passed a functional PS Vita test (8,365 frames, clean exit, audio confirmed by Zeus). Artwork approval, rights review and testing of the final public VPK are still pending.
+> **Status: private v1.0 release preparation.** The candidate with the new artwork passed an extended functional PS Vita test: 52,935 frames, approximately 29 minutes, levels from both campaigns, the 30/60 FPS selector, 27 successful save writes and a clean exit. The relink kit also passed its functional tests. No public download has been authorised yet; rights review and final release authorisation remain pending.
 
 **Version 1.0 · Port by Zeus** · [Español](../README.md)
 
