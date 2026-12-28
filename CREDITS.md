@@ -1,6 +1,6 @@
 # Créditos / Credits
 
-**AVPE Evolution By Zeus — port para PS Vita de Zeus / PS Vita port by Zeus**
+**AVPEE By Zeus — port para PS Vita de Zeus / PS Vita port by Zeus**
 
 ## Agradecimiento especial / Special thanks
 
@@ -53,8 +53,8 @@ Dirigido por Zeus y escrito con ayuda de IA (Claude, de Anthropic), a partir de 
 
 ## Imágenes de la consola / Console images
 
-El icono, la pantalla de carga, el fondo y el botón se generaron con IA (ChatGPT, de OpenAI) a petición de Zeus el 28 de diciembre de 2026, a partir de descripciones propias y sin usar ilustraciones del juego como referencia. No son imágenes oficiales del juego.
-*The icon, loading screen, background and button were generated with AI (OpenAI's ChatGPT) at Zeus's request on 28 December 2026, from original descriptions and without using game artwork as a reference. They are not official images of the game.*
+El icono, la pantalla de carga, el fondo y el botón se generaron y editaron con IA (ChatGPT, de OpenAI) a petición de Zeus el 28 de diciembre de 2026, a partir de descripciones propias y sin usar ilustraciones del juego como referencia. No son imágenes oficiales del juego.
+*The icon, loading screen, background and button were generated and edited with AI (OpenAI's ChatGPT) at Zeus's request on 28 December 2026, from original descriptions and without using game artwork as a reference. They are not official images of the game.*
 
 ## El juego original / The original game
 

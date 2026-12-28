@@ -47,7 +47,7 @@ There are two `libmono.so` and two `libunity.so`. The ones in `assets/` are the 
 
 ## 4. Install and open
 
-Install `AVPE_Evolution_By_Zeus_v1.0.vpk` with VitaShell and accept the extended permissions. The first start is the slowest.
+Install `AVPEE_By_Zeus_v1.0.vpk` with VitaShell and accept the extended permissions. The first start is the slowest.
 
 ## Updating from an earlier version
 

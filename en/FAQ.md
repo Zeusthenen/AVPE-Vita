@@ -29,6 +29,9 @@ No. The port is tuned for 444 MHz. If you use an external plugin, its frequency 
 **Can I buy things with real money?**
 No. The store uses the points you earn by playing.
 
+**Why does "AVPE" appear in a menu and in the data folder?**
+It is the port's earlier technical name. It is kept in the program and in `ux0:data/avpe_evolution/` so that saves and settings are not affected.
+
 **Does it work on PS TV?**
 It has not been tested.
 

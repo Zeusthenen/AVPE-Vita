@@ -2,7 +2,7 @@
 
 [English](en/RELINK.md)
 
-La LGPL te da derecho a usar el port con tus propias versiones de vitaGL, vitaShaRK, pthread-embedded, libsndfile, LAME y mpg123. Para eso se publican dos carpetas en `AVPE_Evolution_v1.0_LGPL_kit.zip`:
+La LGPL te da derecho a usar el port con tus propias versiones de vitaGL, vitaShaRK, pthread-embedded, libsndfile, LAME y mpg123. Para eso se publican dos carpetas en `AVPEE_v1.0_LGPL_kit.zip`:
 
 | Carpeta | Contenido |
 |---|---|

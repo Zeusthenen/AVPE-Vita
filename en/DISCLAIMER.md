@@ -4,7 +4,7 @@
 
 ## Unofficial project
 
-AVPE Evolution By Zeus is an independent, free project for PS Vita, made by a fan. It is not an official product.
+AVPEE By Zeus is an independent, free project for PS Vita, made by a fan. It is not an official product.
 
 It is not affiliated with 20th Century Studios, The Walt Disney Company, Angry Mob Games, Unity Technologies, Google or Sony Interactive Entertainment. None of those companies sponsors it or has approved it.
 
@@ -21,10 +21,11 @@ To recognise the exact version and connect to it, the compiled program contains 
 
 - Three literal 32-byte sequences and one of 24 bytes from `libunity.so`. They are signatures used to check the version.
 - Addresses, offsets and internal names that it needs to link to the game.
-- Four 16-byte sequences that match the game's libraries, inside the connection points.
-- Instructions for building seven corrected methods. The original code of those methods comes from your copy.
+- About 400 single 4-byte instructions from `libunity.so`, each with its position. They are used to check the connection and measurement points.
+- Some short sequences, 16 to 26 bytes long, that match the game's libraries and are common in compiled code.
+- Instructions for building seven corrected versions of six methods. The original code of those methods comes from your copy.
 
-It also includes its own functions that reproduce the result of some Unity functions.
+It also includes its own functions that reproduce the result of some Unity functions. They were written by studying the compiled code, and several follow the order of its operations closely in order to give the same result.
 
 ## Rights in the game
 

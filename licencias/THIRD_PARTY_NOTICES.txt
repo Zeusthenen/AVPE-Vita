@@ -1,4 +1,4 @@
-AVPE Evolution v1.0 - unofficial PS Vita port by Zeus / port no oficial para PS Vita, by Zeus
+AVPEE v1.0 - unofficial PS Vita port by Zeus / port no oficial para PS Vita, by Zeus
 THIRD-PARTY SOFTWARE NOTICES / AVISOS DE SOFTWARE DE TERCEROS
 
 EN  This program uses the libraries listed below. vitaGL, vitaShaRK, pthread-embedded,
@@ -950,7 +950,7 @@ OpenSL ES for PS Vita (AOSP)
  */
 
 Modified files / Ficheros modificados: port to PS Vita by Francisco Jose Garcia Garcia (frangarcj),
-Rinnegatamante, Alessio Tosto and Ivan Epifanov, commit b6cf949 (2026-04-23). Not modified by AVPE Evolution.
+Rinnegatamante, Alessio Tosto and Ivan Epifanov, commit b6cf949 (2026-04-23). Not modified by AVPEE.
 
 --------------------------------------------------------------------
 so_util

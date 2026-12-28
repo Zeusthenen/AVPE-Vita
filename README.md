@@ -2,7 +2,7 @@
 
 ![AVPEE — Port By Zeus](assets/livearea/pic0.png)
 
-> **Estado: preparación privada de la v1.0.** La candidata con las nuevas imágenes ha superado una prueba funcional ampliada en PS Vita: 52.935 fotogramas, unos 29 minutos, ambas campañas representadas, selector 30/60, 27 escrituras de partida correctas y cierre limpio. El kit de reenlazado también ha superado sus pruebas funcionales. La VPK AVPEE renombrada también ha superado una prueba funcional de 7.228 fotogramas, con dos cambios de FPS y cierre ordenado. Los adjuntos y documentos definitivos aún están pendientes de sincronización. No hay descarga pública autorizada; quedan cuestiones jurídicas pendientes y la autorización final.
+> Preparación privada del lanzamiento. Las descargas aún no son públicas y se mantienen documentadas las cuestiones jurídicas pendientes.
 
 **Versión 1.0 · Port de Zeus** · [English](en/README.md)
 

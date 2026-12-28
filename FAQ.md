@@ -29,6 +29,9 @@ No. El port está ajustado para 444 MHz. Si usas un complemento externo, no toca
 **¿Puedo comprar con dinero real?**
 No. La tienda usa los puntos que ganas jugando.
 
+**¿Por qué aparece «AVPE» en algún menú y en la carpeta de datos?**
+Es el nombre técnico anterior del port. Se conserva en el programa y en `ux0:data/avpe_evolution/` para no afectar a las partidas ni a los ajustes.
+
 **¿Funciona en PS TV?**
 No se ha comprobado.
 

@@ -6,6 +6,9 @@
 
 First version.
 
+**Name**
+- The port is called AVPEE. The `TITLE_ID`, data folder, saves and settings do not change.
+
 **Game**
 - Alien and Predator campaigns, in-game store, upgrades and checkpoints.
 - Fixed the known cases of falling through walls and floors, and a lift that blocked progress in the Predator campaign.

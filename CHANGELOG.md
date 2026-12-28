@@ -6,6 +6,9 @@
 
 Primera versión.
 
+**Nombre**
+- El port se llama AVPEE. El `TITLE_ID`, la carpeta de datos, las partidas y los ajustes no cambian.
+
 **Juego**
 - Campañas de Alien y Predator, tienda interna, mejoras y puntos de control.
 - Corregidos los atravesamientos de paredes y suelos conocidos y el bloqueo en un ascensor de la campaña de Predator.

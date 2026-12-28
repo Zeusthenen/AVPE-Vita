@@ -1,4 +1,4 @@
-# Licencia de uso personal de AVPE Evolution By Zeus
+# Licencia de uso personal de AVPEE By Zeus
 
 **Versión 1.0** · [English](en/LICENSE.md)
 
@@ -10,7 +10,7 @@ El resumen es orientativo. Valen las condiciones siguientes.
 
 ## 1. Qué cubre
 
-Cubre el **Código propio**: las partes de AVPE Evolution By Zeus escritas para este proyecto, en forma compilada, dentro de la VPK y del kit de reenlazado, además de su documentación.
+Cubre el **Código propio**: las partes de AVPEE By Zeus escritas para este proyecto, en forma compilada, dentro de la VPK y del kit de reenlazado, además de su documentación.
 
 No cubre:
 

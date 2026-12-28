@@ -2,7 +2,7 @@
 
 ![AVPEE — Port By Zeus](../assets/livearea/pic0.png)
 
-> **Status: private v1.0 release preparation.** The candidate with the new artwork passed an extended functional PS Vita test: 52,935 frames, approximately 29 minutes, levels from both campaigns, the 30/60 FPS selector, 27 successful save writes and a clean exit. The relink kit also passed its functional tests. The renamed AVPEE VPK also passed a functional test of 7,228 frames, with two FPS changes and a clean exit. Final attachments and documentation are awaiting synchronization. No public download has been authorised; legal questions and final authorisation remain pending.
+> Private release preparation. Downloads are not public yet; unresolved legal questions remain recorded.
 
 **Version 1.0 · Port by Zeus** · [Español](../README.md)
 
