@@ -1,10 +1,12 @@
-# AVPE Evolution para PS Vita
+# AVPEE para PS Vita
 
-> **Estado: preparación privada de la v1.0.** La candidata con las nuevas imágenes ha superado una prueba funcional ampliada en PS Vita: 52.935 fotogramas, unos 29 minutos, ambas campañas representadas, selector 30/60, 27 escrituras de partida correctas y cierre limpio. El kit de reenlazado también ha superado sus pruebas funcionales. No hay descarga pública autorizada todavía; la revisión de derechos y la autorización final de lanzamiento siguen pendientes.
+![AVPEE — Port By Zeus](assets/livearea/pic0.png)
+
+> **Estado: preparación privada de la v1.0.** La candidata con las nuevas imágenes ha superado una prueba funcional ampliada en PS Vita: 52.935 fotogramas, unos 29 minutos, ambas campañas representadas, selector 30/60, 27 escrituras de partida correctas y cierre limpio. El kit de reenlazado también ha superado sus pruebas funcionales. La VPK AVPEE renombrada también ha superado una prueba funcional de 7.228 fotogramas, con dos cambios de FPS y cierre ordenado. Los adjuntos y documentos definitivos aún están pendientes de sincronización. No hay descarga pública autorizada; quedan cuestiones jurídicas pendientes y la autorización final.
 
 **Versión 1.0 · Port de Zeus** · [English](en/README.md)
 
-AVPE Evolution permite jugar en PS Vita a la versión para Android de *AVP: Evolution*. Carga los archivos de tu propia copia del juego y los adapta a la consola.
+AVPEE permite jugar en PS Vita a la versión para Android de *AVP: Evolution*. Carga los archivos de tu propia copia del juego y los adapta a la consola.
 
 > **Proyecto no oficial.** Independiente, gratuito y hecho por un aficionado. No está relacionado con los titulares del juego ni con Sony, y tampoco cuenta con su patrocinio o aprobación. Ver [DISCLAIMER.md](DISCLAIMER.md).
 >
@@ -36,7 +38,7 @@ Ninguno de estos elementos se distribuye aquí.
 ## Empezar
 
 1. Prepara los archivos de tu juego como explica [INSTALLATION.md](INSTALLATION.md).
-2. Instala `AVPE_Evolution_By_Zeus_v1.0.vpk` con VitaShell.
+2. Instala `AVPEE_By_Zeus_v1.0.vpk` con VitaShell.
 3. Abre el juego. El primer arranque es el más lento, porque se crean los gráficos que después quedan guardados.
 
 ## Selector de 30 / 60 FPS

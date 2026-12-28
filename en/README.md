@@ -1,10 +1,12 @@
-# AVPE Evolution for PS Vita
+# AVPEE for PS Vita
 
-> **Status: private v1.0 release preparation.** The candidate with the new artwork passed an extended functional PS Vita test: 52,935 frames, approximately 29 minutes, levels from both campaigns, the 30/60 FPS selector, 27 successful save writes and a clean exit. The relink kit also passed its functional tests. No public download has been authorised yet; rights review and final release authorisation remain pending.
+![AVPEE — Port By Zeus](../assets/livearea/pic0.png)
+
+> **Status: private v1.0 release preparation.** The candidate with the new artwork passed an extended functional PS Vita test: 52,935 frames, approximately 29 minutes, levels from both campaigns, the 30/60 FPS selector, 27 successful save writes and a clean exit. The relink kit also passed its functional tests. The renamed AVPEE VPK also passed a functional test of 7,228 frames, with two FPS changes and a clean exit. Final attachments and documentation are awaiting synchronization. No public download has been authorised; legal questions and final authorisation remain pending.
 
 **Version 1.0 · Port by Zeus** · [Español](../README.md)
 
-AVPE Evolution lets you play the Android version of *AVP: Evolution* on PS Vita. It loads the files of your own copy of the game and adapts them to the console.
+AVPEE lets you play the Android version of *AVP: Evolution* on PS Vita. It loads the files of your own copy of the game and adapts them to the console.
 
 > **Unofficial project.** Independent, free and made by a fan. It is not affiliated with, sponsored by or endorsed by the owners of the game or Sony. See [DISCLAIMER.md](DISCLAIMER.md).
 >
@@ -36,7 +38,7 @@ None of these items is distributed here.
 ## Getting started
 
 1. Prepare your game files as described in [INSTALLATION.md](INSTALLATION.md).
-2. Install `AVPE_Evolution_By_Zeus_v1.0.vpk` with VitaShell.
+2. Install `AVPEE_By_Zeus_v1.0.vpk` with VitaShell.
 3. Open the game. The first start is the slowest, because it builds graphics data that is then kept.
 
 ## 30 / 60 FPS selector
