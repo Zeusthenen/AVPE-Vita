@@ -2,7 +2,7 @@
 
 ![AVPEE — Port By Zeus](assets/livearea/pic0.png)
 
-> Preparación privada del lanzamiento. Las descargas aún no son públicas y se mantienen documentadas las cuestiones jurídicas pendientes.
+> **AVPEE v1.0 ya está disponible.** [Descarga la VPK y el kit LGPL en Releases.](https://github.com/Zeusthenen/AVPE-Vita/releases/tag/v1.0)
 
 **Versión 1.0 · Port de Zeus** · [English](en/README.md)
 
