@@ -978,6 +978,14 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 --------------------------------------------------------------------
+LiveArea images / Imagenes de LiveArea
+--------------------------------------------------------------------
+Icon, loading screen, background and button: generated with AI at the request of Zeus (December 2026) from
+original descriptions. They are not official images of the game.
+Icono, pantalla de carga, fondo y boton: generados con IA a peticion de Zeus (diciembre de 2026) a partir de
+descripciones propias. No son imagenes oficiales del juego.
+
+--------------------------------------------------------------------
 The original game / El juego original
 --------------------------------------------------------------------
 AVP: Evolution game software (c) 2013 Angry Mob Games. Alien and Predator elements (c) 2013 Twentieth

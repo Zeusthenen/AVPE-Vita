@@ -1,6 +1,6 @@
 # AVPE Evolution By Zeus Personal Use Licence
 
-**Version 1.0 · DRAFT, pending legal review** · [Español](../LICENSE.md)
+**Version 1.0** · [Español](../LICENSE.md)
 
 © 2026 Zeus. All rights reserved, except for the permissions given here.
 

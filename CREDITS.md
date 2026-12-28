@@ -51,6 +51,11 @@ Versiones y licencias / Versions and licences: [THIRD_PARTY_NOTICES.md](THIRD_PA
 Dirigido por Zeus y escrito con ayuda de IA (Claude, de Anthropic), a partir de las especificaciones públicas. Licencia ISC.
 *Directed by Zeus and written with AI assistance (Claude, by Anthropic), from the public specifications. ISC licence.*
 
+## Imágenes de la consola / Console images
+
+El icono, la pantalla de carga, el fondo y el botón se generaron con IA (ChatGPT, de OpenAI) a petición de Zeus el 28 de diciembre de 2026, a partir de descripciones propias y sin usar ilustraciones del juego como referencia. No son imágenes oficiales del juego.
+*The icon, loading screen, background and button were generated with AI (OpenAI's ChatGPT) at Zeus's request on 28 December 2026, from original descriptions and without using game artwork as a reference. They are not official images of the game.*
+
 ## El juego original / The original game
 
 *AVP: Evolution*: programa del juego / game software © 2013 Angry Mob Games. Elementos de / elements of *Alien* & *Predator* © 2013 Twentieth Century Fox Film Corporation (hoy / now 20th Century Studios). Publicado por / published by Fox Digital Entertainment.

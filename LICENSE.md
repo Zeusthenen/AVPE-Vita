@@ -1,6 +1,6 @@
 # Licencia de uso personal de AVPE Evolution By Zeus
 
-**Versión 1.0 · BORRADOR, pendiente de revisión jurídica** · [English](en/LICENSE.md)
+**Versión 1.0** · [English](en/LICENSE.md)
 
 © 2026 Zeus. Todos los derechos reservados, salvo los permisos que se dan aquí.
 

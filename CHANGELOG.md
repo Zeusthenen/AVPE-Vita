@@ -22,5 +22,6 @@ Primera versión.
 - Zeus GLSL Preprocessor sustituye a un componente GPL.
 - vitaShaRK se compila sin SceShaccCgExt.
 - Las correcciones del código del juego se montan en la consola con la copia del usuario. El programa no incluye esos métodos. Sí incluye datos breves para reconocer la versión: ver [DISCLAIMER.md](DISCLAIMER.md).
+- Imágenes nuevas para el icono y la LiveArea, sin personajes ni logotipos del juego.
 - La VPK incluye los avisos y los textos de licencia en la carpeta `licencias`.
 - Se han quitado de la VPK un número de serie y las rutas del PC de compilación.
