@@ -1,91 +1,79 @@
-# AVPE for PS Vita
+# AVPE Evolution para PS Vita
 
-**Port by Zeus**
+> **Estado: preparación privada de la v1.0.** Todavía no hay descarga pública autorizada. El kit de reenlazado ha superado una prueba funcional en PS Vita (8.365 fotogramas, salida limpia, audio confirmado por Zeus). Quedan pendientes la aprobación de las imágenes, la revisión de derechos y la prueba de la VPK pública final.
 
-A fan-made compatibility project for running *Alien vs. Predator: Evolution* on PlayStation Vita.
+**Versión 1.0 · Port de Zeus** · [English](en/README.md)
 
-> **Release status: in private testing.** The first release is not available yet. Final hardware validation, installation instructions and third-party license review are pending.
+AVPE Evolution permite jugar en PS Vita a la versión para Android de *AVP: Evolution*. Carga los archivos de tu propia copia del juego y los adapta a la consola.
 
-[Español](#español) · [Report a problem](#reporting-issues) · [Releases](https://github.com/Zeusthenen/AVPE-Vita/releases)
+> **Proyecto no oficial.** Independiente, gratuito y hecho por un aficionado. No está relacionado con los titulares del juego ni con Sony, y tampoco cuenta con su patrocinio o aprobación. Ver [DISCLAIMER.md](DISCLAIMER.md).
+>
+> **Necesitas tu propia copia legítima del juego.** Aquí no se distribuye ningún archivo suyo y no se responderán peticiones para conseguirlo.
 
-## Features
+## Qué ofrece
 
-- PlayStation Vita controls.
-- Low and Medium graphics settings, with the original blood option.
-- An optional 30 / 60 FPS cap, selectable in-game.
-- Persistent settings and support for existing player profiles.
-- Performance and stability improvements developed and tested on real hardware.
+- Las dos campañas, Alien y Predator, con sus mejoras y su tienda interna.
+- Controles físicos de la consola.
+- Selector de 30 o 60 FPS sin salir del juego.
+- Opciones de calidad gráfica y sangre del juego original.
+- Partidas y ajustes en una carpeta propia, que se conservan al actualizar.
+- Correcciones de estabilidad y de colisiones en varios niveles.
 
-The 30 and 60 FPS settings are frame-rate targets, not a guarantee of minimum performance. Demanding scenes may run below the selected limit.
+Las compras con dinero real no están disponibles.
 
-## Performance menu
+## Requisitos
 
-Hold **SELECT**, then press **L + R** to open the port menu when the game is not loading.
+| Qué | Dónde |
+|---|---|
+| PS Vita con HENkaku o Ensō y homebrew no seguro activado | — |
+| `kubridge.skprx`, complemento de kernel externo | [Repositorio de bythos14](https://github.com/bythos14/kubridge) |
+| `libshacccg.suprx` en `ur0:data/` | Se obtiene de tu propia consola |
+| Tu copia de *AVP: Evolution* para Android, versión **1.5.2** | Ver [INSTALLATION.md](INSTALLATION.md) |
+| Alrededor de 1,1 GB libres | — |
 
-- **Up / Down:** select 30 or 60 FPS.
-- **Cross:** apply.
-- **Circle:** close.
+Ninguno de estos elementos se distribuye aquí.
 
-The setting is saved. The default is 60 FPS.
+## Empezar
 
-## Installation & requirements
+1. Prepara los archivos de tu juego como explica [INSTALLATION.md](INSTALLATION.md).
+2. Instala `AVPE_Evolution_By_Zeus_v1.0.vpk` con VitaShell.
+3. Abre el juego. El primer arranque es el más lento, porque se crean los gráficos que después quedan guardados.
 
-Final installation instructions will be provided with the first release candidate, once the new data paths and migration of saved games have been verified on hardware.
+## Selector de 30 / 60 FPS
 
-This repository does not contain the original game's APK, OBB, artwork, audio or other game data. Use your own lawfully obtained game files. No third-party data or software is being distributed here.
+Mantén **SELECT** y pulsa **L** y **R** a la vez. Elige con arriba y abajo, aplica con **X** y cierra con **O**. La elección se guarda.
 
-## Development status
+- **30 FPS:** ritmo más regular en los combates cargados.
+- **60 FPS:** más fluido en zonas tranquilas; puede bajar cuando hay muchos enemigos.
 
-| Milestone | Status |
-| --- | --- |
-| Performance optimisation | Implemented and tested |
-| Complete campaign playthroughs | Tested in earlier builds |
-| 30 / 60 FPS selector | Initial hardware test passed |
-| Final paths and clock profile | In validation |
-| Long-session stability | Final build retest pending |
-| First release candidate | Pending |
+El selector fija un máximo. No garantiza que se alcance siempre.
 
-## Reporting issues
+## Configuración recomendada
 
-When a test build is available, please include the exact build ID, Vita model, firmware, graphics setting, FPS mode, and steps to reproduce the issue. If available, attach a relevant log or crash report after removing personal information. Do not upload game files or proprietary assets.
+Calidad **media** con la **sangre** activada. El port arranca a 444 MHz de CPU y 222 MHz de GPU. Si un complemento externo ya ha puesto 500 MHz, se respeta.
 
-Use the [bug report template](https://github.com/Zeusthenen/AVPE-Vita/issues/new?template=bug_report.md).
+## Documentación
 
-## Credits & third-party notices
+| Documento | Contenido |
+|---|---|
+| [INSTALLATION.md](INSTALLATION.md) | Instalar, actualizar y hacer copias |
+| [FAQ.md](FAQ.md) | Preguntas frecuentes y limitaciones conocidas |
+| [REPORTING_BUGS.md](REPORTING_BUGS.md) | Cómo avisar de un fallo |
+| [CHANGELOG.md](CHANGELOG.md) | Cambios |
+| [DISCLAIMER.md](DISCLAIMER.md) | Proyecto no oficial y copia legítima |
+| [CREDITS.md](CREDITS.md) | Créditos |
+| [LICENSE.md](LICENSE.md) | Licencia de uso personal |
+| [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) | Software de terceros |
+| [RELINK.md](RELINK.md) | Cambiar las bibliotecas LGPL |
 
-- **Zeus** — project development, hardware testing and port maintenance.
-- Original game, characters, names and assets remain the property of their respective rights holders.
+## Agradecimientos
 
-This is an unofficial fan project, not affiliated with or endorsed by the original game's developers or rights holders.
+Gracias a todos los desarrolladores cuyas herramientas y bibliotecas hacen posible este port, en especial a la comunidad de PS Vita. Están en [CREDITS.md](CREDITS.md).
 
-The final third-party dependency and license notices will be added after review, before any authorized release.
+## Dedicatoria
+
+> Dedico este proyecto a mis dos hijos, a mi comunidad de Telegram y al grupo de Facebook PS Vita Gamers Latinoamérica. Con cariño, Zeus.
 
 ---
 
-## Español
-
-**AVPE para PS Vita — Port By Zeus**
-
-Proyecto de compatibilidad no oficial, actualmente en pruebas privadas.
-
-### Características
-
-- Controles adaptados a PS Vita.
-- Calidad Baja y Media, con la opción de sangre del juego.
-- Selector de 30 / 60 FPS mediante **SELECT + L + R**.
-- Ajustes persistentes y conservación de perfiles.
-- Mejoras de rendimiento y estabilidad comprobadas en hardware real.
-
-Los límites de FPS son objetivos de rendimiento; las escenas más exigentes pueden bajar de la cifra seleccionada.
-
-### Instalación
-
-Las instrucciones definitivas se publicarán con la primera versión candidata, una vez comprobadas las rutas y la migración de partidas.
-
-El repositorio no incluye los archivos originales del juego. Utiliza tus propios datos obtenidos legalmente.
-
-### Estado del proyecto
-
-El proyecto sigue en pruebas. La validación prolongada del binario definitivo y la revisión de licencias están pendientes.
-
-Para comunicar problemas, usa [Issues](https://github.com/Zeusthenen/AVPE-Vita/issues) cuando tengas una versión de prueba. Indica el modelo de consola, la versión, las opciones y cómo reproducir el problema.
+«Aliens vs. Predator», «Alien» y «Predator» son marcas de sus titulares. PlayStation y PS Vita son marcas de Sony Interactive Entertainment. Se citan solo para indicar con qué es compatible el port.

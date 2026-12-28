@@ -1,0 +1,990 @@
+AVPE Evolution v1.0 - unofficial PS Vita port by Zeus / port no oficial para PS Vita, by Zeus
+THIRD-PARTY SOFTWARE NOTICES / AVISOS DE SOFTWARE DE TERCEROS
+
+EN  This program uses the libraries listed below. vitaGL, vitaShaRK, pthread-embedded,
+    libsndfile, LAME and mpg123 are covered by the GNU LGPL and are statically linked.
+    You may modify them and relink the program with the relinking kit published with this
+    version, and you may reverse engineer the program to debug such modifications.
+    The full licence texts are in the "licencias" folder.
+
+ES  Este programa usa las bibliotecas siguientes. vitaGL, vitaShaRK, pthread-embedded,
+    libsndfile, LAME y mpg123 tienen licencia GNU LGPL y se enlazan de forma estatica.
+    Puedes modificarlas y volver a enlazar el programa con el kit de reenlazado que se
+    publica con esta version, y se permite la ingenieria inversa del programa para
+    depurar esas modificaciones. Los textos completos estan en la carpeta "licencias".
+
+The ISC licence of the Zeus GLSL Preprocessor covers only that component (avpe_glslpp.c/.h).
+La licencia ISC del Zeus GLSL Preprocessor cubre solo ese componente (avpe_glslpp.c/.h).
+
+vitaGL (c5d2ad6 + 8476e0c + cambios AVPE)
+  Authors/Autores: Rinnegatamante y colaboradores
+  Source/Origen: https://github.com/Rinnegatamante/vitaGL
+  Licence/Licencia: LGPL-3.0
+
+Zeus GLSL Preprocessor (avpe_glslpp, dentro de vitaGL) (v1.0 (código sin cambios desde RC2))
+  Authors/Autores: Zeus
+  Source/Origen: este paquete
+  Licence/Licencia: ISC
+
+cabecera paramquery (dentro de vitaGL) (—)
+  Authors/Autores: SonicMastr
+  Source/Origen: https://github.com/SonicMastr/Pigs-In-A-Blanket
+  Licence/Licencia: LGPL-3.0
+
+ATITC (dentro de vitaGL) (2010-2014)
+  Authors/Autores: cocos2d-x.org, Chukong
+  Source/Origen: http://www.cocos2d-x.org
+  Licence/Licencia: MIT
+
+EAC/ETC2 detex (dentro de vitaGL) (2015)
+  Authors/Autores: Harm Hanemaaijer
+  Source/Origen: —
+  Licence/Licencia: ISC
+
+ETC1 (dentro de vitaGL) (2009)
+  Authors/Autores: Google Inc.
+  Source/Origen: —
+  Licence/Licencia: Apache-2.0
+
+stb_dxt 1.09 (dentro de vitaGL) (1.09)
+  Authors/Autores: Fabian Giesen, Sean Barrett
+  Source/Origen: https://github.com/nothings/stb
+  Licence/Licencia: MIT o dominio público
+
+xxHash (dentro de vitaGL) (2012-2023)
+  Authors/Autores: Yann Collet
+  Source/Origen: https://github.com/Cyan4973/xxHash
+  Licence/Licencia: BSD-2
+
+texture_swizzler (dentro de vitaGL) (—)
+  Authors/Autores: Bythos (aportado a vitaGL en su PR 89)
+  Source/Origen: https://github.com/Rinnegatamante/vitaGL/pull/89
+  Licence/Licencia: LGPL-3.0 (la de vitaGL)
+
+vitaShaRK (5d99fe8 (2023-04-01))
+  Authors/Autores: Rinnegatamante
+  Source/Origen: https://github.com/Rinnegatamante/vitaShaRK
+  Licence/Licencia: LGPL-3.0
+
+pthread-embedded (63e1cd9)
+  Authors/Autores: J. E. Bossom, colaboradores de Pthreads-win32, J. Schmidlapp, Davee
+  Source/Origen: https://github.com/vitasdk/pthread-embedded
+  Licence/Licencia: LGPL-2.1 (+ MIT en la parte de Vita)
+
+libsndfile (1.2.2)
+  Authors/Autores: Erik de Castro Lopo y colaboradores
+  Source/Origen: https://github.com/libsndfile/libsndfile
+  Licence/Licencia: LGPL-2.1+
+
+GSM 06.10 (dentro de libsndfile) (—)
+  Authors/Autores: J. Degener, C. Bormann, TU Berlin
+  Source/Origen: —
+  Licence/Licencia: Permisiva TU Berlin
+
+G.72x (dentro de libsndfile) (—)
+  Authors/Autores: Sun Microsystems
+  Source/Origen: —
+  Licence/Licencia: Permisiva Sun
+
+ALAC (dentro de libsndfile) (—)
+  Authors/Autores: Apple Inc.
+  Source/Origen: —
+  Licence/Licencia: Apache-2.0
+
+LAME (3.100)
+  Authors/Autores: The LAME Project
+  Source/Origen: https://lame.sourceforge.io
+  Licence/Licencia: LGPL-2.0+
+
+mpg123 (1.33.4 (rutas del binario))
+  Authors/Autores: Michael Hipp, Thomas Orgis y colaboradores
+  Source/Origen: https://mpg123.de
+  Licence/Licencia: LGPL-2.1
+
+OpenSLES para Vita (b6cf949)
+  Authors/Autores: AOSP; port de frangarcj; Khronos
+  Source/Origen: https://github.com/frangarcj/opensles
+  Licence/Licencia: Apache-2.0 (AOSP y port) y permisiva Khronos
+
+Opus (1.6.1)
+  Authors/Autores: Xiph.Org, Skype, Microsoft y otros
+  Source/Origen: https://opus-codec.org
+  Licence/Licencia: BSD-3
+
+Ogg (1.3.6)
+  Authors/Autores: Xiph.Org
+  Source/Origen: https://xiph.org
+  Licence/Licencia: BSD-3
+
+Vorbis (1.3.7)
+  Authors/Autores: Xiph.Org
+  Source/Origen: https://xiph.org
+  Licence/Licencia: BSD-3
+
+FLAC (1.3.4)
+  Authors/Autores: Josh Coalson, Xiph.Org
+  Source/Origen: https://xiph.org/flac
+  Licence/Licencia: BSD-3
+
+zlib (1.3.2)
+  Authors/Autores: Jean-loup Gailly, Mark Adler
+  Source/Origen: https://zlib.net
+  Licence/Licencia: Zlib
+
+math-neon (0faab81)
+  Authors/Autores: Lachlan Tychsen-Smith
+  Source/Origen: https://github.com/Rinnegatamante/math-neon
+  Licence/Licencia: MIT
+
+newlib (libc y libm) (c1bd5fc)
+  Authors/Autores: Red Hat, UC Berkeley y otros
+  Source/Origen: https://github.com/vitasdk/newlib
+  Licence/Licencia: Varias permisivas (COPYING.NEWLIB)
+
+libstdc++ y libgcc (GCC 15.2.0)
+  Authors/Autores: Free Software Foundation
+  Source/Origen: https://gcc.gnu.org
+  Licence/Licencia: GPL-3.0 con Runtime Library Exception 3.1
+
+vita-headers (stubs) (de02de2)
+  Authors/Autores: Colaboradores de VitaSDK
+  Source/Origen: https://github.com/vitasdk/vita-headers
+  Licence/Licencia: MIT
+
+taiHEN (stubs) (0.11)
+  Authors/Autores: Yifan Lu
+  Source/Origen: https://github.com/yifanlu/taiHEN
+  Licence/Licencia: MIT
+
+kubridge (stubs) (interfaz de bythos14 a4ef20f–417ddde)
+  Authors/Autores: TheOfficialFloW; fork de bythos14
+  Source/Origen: https://github.com/bythos14/kubridge
+  Licence/Licencia: Sin licencia publicada. Requisito externo: no se distribuye
+
+soloader-boilerplate (80e9b36, modificado / modified by Zeus)
+  Authors/Autores: Andy Nguyen, Rinnegatamante, Volodymyr Atamanenko, GrapheneCt, fgsfds, Ellie J Turner
+  Source/Origen: https://github.com/v-atamanenko/soloader-boilerplate
+  Licence/Licencia: MIT
+
+so_util (modificado / modified by Zeus)
+  Authors/Autores: Andy Nguyen
+  Source/Origen: https://github.com/Rinnegatamante/so_util
+  Licence/Licencia: MIT
+
+FalsoJNI (adb0744, modificado / modified by Zeus)
+  Authors/Autores: Volodymyr Atamanenko
+  Source/Origen: https://github.com/v-atamanenko/FalsoJNI
+  Licence/Licencia: MIT; partes AOSP Apache-2.0
+
+y2038 time64 (2007-2008)
+  Authors/Autores: Michael G Schwern
+  Source/Origen: https://github.com/evalEmpire/y2038
+  Licence/Licencia: MIT
+
+_errno_bionic.h (2008)
+  Authors/Autores: AOSP
+  Source/Origen: —
+  Licence/Licencia: BSD-2
+
+sha1 (—)
+  Authors/Autores: Brad Conte
+  Source/Origen: https://github.com/B-Con/crypto-algorithms
+  Licence/Licencia: Dominio público
+
+_ctype.c (—)
+  Authors/Autores: J.T. Conklin (NetBSD)
+  Source/Origen: —
+  Licence/Licencia: Dominio público
+
+elf.h (1995-2018)
+  Authors/Autores: Free Software Foundation (glibc)
+  Source/Origen: —
+  Licence/Licencia: LGPL-2.1+
+
+Aileron Regular (tipografía de los menús)
+  Authors/Autores: Sora Sagano
+  Source/Origen: https://dotcolon.net/font/aileron
+  Licence/Licencia: CC0
+
+TRADEMARKS / MARCAS
+  "Aliens vs. Predator", "Alien" and "Predator" belong to their owners. PlayStation and PS Vita are
+  trademarks of Sony Interactive Entertainment. Android is a trademark of Google LLC. Unity is a
+  trademark of Unity Technologies. This project is unofficial and is not affiliated with, sponsored
+  or endorsed by any of them. A legitimate copy of the game is required; no game file is included.
+  Estas marcas pertenecen a sus titulares. Proyecto no oficial, sin relacion con ellos, sin su
+  patrocinio ni su aprobacion. Hace falta una copia legitima del juego; no se incluye ninguno de
+  sus archivos.
+
+=== AVISOS LITERALES DE CABECERA ===
+Copiados sin cambios de los ficheros usados en la compilacion.
+
+--------------------------------------------------------------------
+so_util
+--------------------------------------------------------------------
+/* so_util.c -- utils to load and hook .so modules
+ *
+ * Copyright (C) 2021 Andy Nguyen
+ *
+ * This software may be modified and distributed under the terms
+ * of the MIT license.	See the LICENSE file for details.
+ */
+
+--------------------------------------------------------------------
+elf.h (glibc)
+--------------------------------------------------------------------
+/* This file defines standard ELF types, structures, and macros.
+   Copyright (C) 1995-2018 Free Software Foundation, Inc.
+   This file is part of the GNU C Library.
+
+   The GNU C Library is free software; you can redistribute it and/or
+   modify it under the terms of the GNU Lesser General Public
+   License as published by the Free Software Foundation; either
+   version 2.1 of the License, or (at your option) any later version.
+
+   The GNU C Library is distributed in the hope that it will be useful,
+   but WITHOUT ANY WARRANTY; without even the implied warranty of
+   MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+   Lesser General Public License for more details.
+
+   You should have received a copy of the GNU Lesser General Public
+   License along with the GNU C Library; if not, see
+   <http://www.gnu.org/licenses/>.  */
+
+--------------------------------------------------------------------
+FalsoJNI: FalsoJNI.c
+--------------------------------------------------------------------
+/*
+ * FalsoJNI.c
+ *
+ * Fake Java Native Interface, providing JavaVM and JNIEnv objects.
+ *
+ * Copyright (C) 2022-2023 Volodymyr Atamanenko
+ *
+ * This software may be modified and distributed under the terms
+ * of the MIT license. See the LICENSE file for details.
+ *
+ * Contains parts of Dalvik implementation of JNI interfaces,
+ * Copyright (C) 2008 The Android Open Source Project
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ * http://www.apache.org/licenses/LICENSE-2.0
+ */
+
+--------------------------------------------------------------------
+FalsoJNI: ImplBridge
+--------------------------------------------------------------------
+/*
+ * FalsoJNI_ImplBridge.c
+ *
+ * Fake Java Native Interface, providing JavaVM and JNIEnv objects.
+ *
+ * Copyright (C) 2021 Andy Nguyen
+ * Copyright (C) 2021 Rinnegatamante
+ * Copyright (C) 2022 Volodymyr Atamanenko
+ *
+ * This software may be modified and distributed under the terms
+ * of the MIT license. See the LICENSE file for details.
+ */
+
+--------------------------------------------------------------------
+jni.h (AOSP)
+--------------------------------------------------------------------
+/*
+ * Copyright (C) 2006 The Android Open Source Project
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *      http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+ */
+
+--------------------------------------------------------------------
+sha1
+--------------------------------------------------------------------
+/*********************************************************************
+* Filename:   sha1.c
+* Author:     Brad Conte (brad AT bradconte.com)
+* Copyright:
+* Disclaimer: This code is presented "as is" without any guarantees.
+* Details:    Implementation of the SHA1 hashing algorithm.
+              Algorithm specification can be found here:
+               * http://csrc.nist.gov/publications/fips/fips180-2/fips180-2withchangenotice.pdf
+              This implementation uses little endian byte order.
+*********************************************************************/
+
+--------------------------------------------------------------------
+soloader-boilerplate: dynlib.c
+--------------------------------------------------------------------
+/*
+ * Copyright (C) 2021      Andy Nguyen
+ * Copyright (C) 2021      Rinnegatamante
+ * Copyright (C) 2022-2024 Volodymyr Atamanenko
+ * Copyright (C) 2026      Ellie J Turner
+ *
+ * This software may be modified and distributed under the terms
+ * of the MIT license. See the LICENSE file for details.
+ */
+
+--------------------------------------------------------------------
+soloader-boilerplate: pthr.c
+--------------------------------------------------------------------
+/*
+ * Copyright (C) 2021      Andy Nguyen
+ * Copyright (C) 2022      Rinnegatamante
+ * Copyright (C) 2022      GrapheneCt
+ * Copyright (C) 2022-2024 Volodymyr Atamanenko
+ *
+ * This software may be modified and distributed under the terms
+ * of the MIT license. See the LICENSE file for details.
+ */
+
+--------------------------------------------------------------------
+soloader-boilerplate: dialog.c
+--------------------------------------------------------------------
+/*
+ * Copyright (C) 2021      Andy Nguyen
+ * Copyright (C) 2021      fgsfds
+ * Copyright (C) 2022-2023 Volodymyr Atamanenko
+ *
+ * This software may be modified and distributed under the terms
+ * of the MIT license. See the LICENSE file for details.
+ */
+
+--------------------------------------------------------------------
+soloader-boilerplate: log.h
+--------------------------------------------------------------------
+/*
+ * Copyright (C) 2009      The Android Open Source Project
+ * Copyright (C) 2021      Andy Nguyen
+ * Copyright (C) 2022      Rinnegatamante
+ * Copyright (C) 2022-2023 Volodymyr Atamanenko
+ *
+ * This software may be modified and distributed under the terms
+ * of the MIT license. See the LICENSE file for details.
+ */
+
+--------------------------------------------------------------------
+_ctype.c (NetBSD)
+--------------------------------------------------------------------
+/*
+ * Written by J.T. Conklin <jtc@netbsd.org>.
+ *
+ * Public domain.
+ */
+
+--------------------------------------------------------------------
+_errno_bionic.h (AOSP)
+--------------------------------------------------------------------
+/*
+ * Copyright (C) 2008 The Android Open Source Project
+ * All rights reserved.
+ *
+ * Redistribution and use in source and binary forms, with or without
+ * modification, are permitted provided that the following conditions
+ * are met:
+ *  * Redistributions of source code must retain the above copyright
+ *    notice, this list of conditions and the following disclaimer.
+ *  * Redistributions in binary form must reproduce the above copyright
+ *    notice, this list of conditions and the following disclaimer in
+ *    the documentation and/or other materials provided with the
+ *    distribution.
+ *
+ * THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+ * "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+ * LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS
+ * FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE
+ * COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT,
+ * INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING,
+ * BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS
+ * OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED
+ * AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
+ * OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT
+ * OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF
+ * SUCH DAMAGE.
+ */
+
+--------------------------------------------------------------------
+y2038 time64
+--------------------------------------------------------------------
+/*
+
+Copyright (c) 2007-2008  Michael G Schwern
+
+This software originally derived from Paul Sheer's pivotal_gmtime_r.c.
+
+The MIT License:
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+*/
+
+--------------------------------------------------------------------
+vitaGL
+--------------------------------------------------------------------
+/*
+ * This file is part of vitaGL
+ * Copyright 2017, 2018, 2019, 2020 Rinnegatamante
+ *
+ * This program is free software: you can redistribute it and/or modify
+ * it under the terms of the GNU Lesser General Public License as published
+ * by the Free Software Foundation, version 3 of the License, or (at your
+ * option) any later version.
+ *
+ * This program is distributed in the hope that it will be useful, but
+ * WITHOUT ANY WARRANTY; without even the implied warranty of
+ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU
+ * General Public License for more details.
+ *
+ * You should have received a copy of the GNU General Public License
+ * along with this program. If not, see <http://www.gnu.org/licenses/>.
+ */
+
+--------------------------------------------------------------------
+vitaGL: ATITC (cocos2d-x)
+--------------------------------------------------------------------
+/****************************************************************************
+Copyright (c) 2010-2012 cocos2d-x.org
+Copyright (c) 2013-2014 Chukong Technologies Inc.
+http://www.cocos2d-x.org
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+****************************************************************************/
+
+--------------------------------------------------------------------
+vitaGL: EAC/ETC2 (detex)
+--------------------------------------------------------------------
+/*
+
+Copyright (c) 2015 Harm Hanemaaijer <fgenfb@yahoo.com>
+
+Permission to use, copy, modify, and/or distribute this software for any
+purpose with or without fee is hereby granted, provided that the above
+copyright notice and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+
+*/
+
+--------------------------------------------------------------------
+vitaGL: ETC1 (Google)
+--------------------------------------------------------------------
+// Copyright 2009 Google Inc.
+//
+// Licensed under the Apache License, Version 2.0 (the "License");
+// you may not use this file except in compliance with the License.
+// You may obtain a copy of the License at
+//
+//     http://www.apache.org/licenses/LICENSE-2.0
+//
+// Unless required by applicable law or agreed to in writing, software
+// distributed under the License is distributed on an "AS IS" BASIS,
+// WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+// See the License for the specific language governing permissions and
+// limitations under the License.
+
+--------------------------------------------------------------------
+vitaGL: xxHash
+--------------------------------------------------------------------
+/*
+ * xxHash - Extremely Fast Hash algorithm
+ * Header File
+ * Copyright (C) 2012-2023 Yann Collet
+ *
+ * BSD 2-Clause License (https://www.opensource.org/licenses/bsd-license.php)
+ *
+ * Redistribution and use in source and binary forms, with or without
+ * modification, are permitted provided that the following conditions are
+ * met:
+ *
+ *    * Redistributions of source code must retain the above copyright
+ *      notice, this list of conditions and the following disclaimer.
+ *    * Redistributions in binary form must reproduce the above
+ *      copyright notice, this list of conditions and the following disclaimer
+ *      in the documentation and/or other materials provided with the
+ *      distribution.
+ *
+ * THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+ * "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+ * LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+ * A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+ * OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+ * SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+ * LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+ * DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+ * THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+ * (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+ * OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+ *
+ * You can contact the author at:
+ *   - xxHash homepage: https://www.xxhash.com
+ *   - xxHash source repository: https://github.com/Cyan4973/xxHash
+ */
+
+--------------------------------------------------------------------
+vitaShaRK
+--------------------------------------------------------------------
+/*
+ * This file is part of vitaShaRK
+ * Copyright 2017, 2018, 2019, 2020 Rinnegatamante
+ *
+ * This program is free software: you can redistribute it and/or modify
+ * it under the terms of the GNU Lesser General Public License as published
+ * by the Free Software Foundation, version 3 of the License, or (at your
+ * option) any later version.
+ *
+ * This program is distributed in the hope that it will be useful, but
+ * WITHOUT ANY WARRANTY; without even the implied warranty of
+ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU
+ * General Public License for more details.
+ *
+ * You should have received a copy of the GNU General Public License
+ * along with this program. If not, see <http://www.gnu.org/licenses/>.
+ */
+
+--------------------------------------------------------------------
+pthread-embedded
+--------------------------------------------------------------------
+/* This is an implementation of the threads API of POSIX 1003.1-2001.
+ *
+ * --------------------------------------------------------------------------
+ *
+ *      Pthreads-embedded (PTE) - POSIX Threads Library for embedded systems
+ *      Copyright(C) 2008 Jason Schmidlapp
+ *
+ *      Contact Email: jschmidlapp@users.sourceforge.net
+ *
+ *
+ *      Pthreads-embedded (PTE) - POSIX Threads Library for embedded systems
+ *      Copyright(C) 2008 Jason Schmidlapp
+ *
+ *      Contact Email: jschmidlapp@users.sourceforge.net
+ *
+ *
+ *      Based upon Pthreads-win32 - POSIX Threads Library for Win32
+ *      Copyright(C) 1998 John E. Bossom
+ *      Copyright(C) 1999,2005 Pthreads-win32 contributors
+ *
+ *      Contact Email: rpj@callisto.canberra.edu.au
+ *
+ *      The original list of contributors to the Pthreads-win32 project
+ *      is contained in the file CONTRIBUTORS.ptw32 included with the
+ *      source code distribution. The list can also be seen at the
+ *      following World Wide Web location:
+ *      http://sources.redhat.com/pthreads-win32/contributors.html
+ *
+ *      This library is free software; you can redistribute it and/or
+ *      modify it under the terms of the GNU Lesser General Public
+ *      License as published by the Free Software Foundation; either
+ *      version 2 of the License, or (at your option) any later version.
+ *
+ *      This library is distributed in the hope that it will be useful,
+ *      but WITHOUT ANY WARRANTY; without even the implied warranty of
+ *      MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+ *      Lesser General Public License for more details.
+ *
+ *      You should have received a copy of the GNU Lesser General Public
+ *      License along with this library in the file COPYING.LIB;
+ *      if not, write to the Free Software Foundation, Inc.,
+ *      59 Temple Place - Suite 330, Boston, MA 02111-1307, USA
+ */
+
+--------------------------------------------------------------------
+libsndfile
+--------------------------------------------------------------------
+/*
+** Copyright (C) 1999-2016 Erik de Castro Lopo <erikd@mega-nerd.com>
+**
+** This program is free software; you can redistribute it and/or modify
+** it under the terms of the GNU Lesser General Public License as published by
+** the Free Software Foundation; either version 2.1 of the License, or
+** (at your option) any later version.
+**
+** This program is distributed in the hope that it will be useful,
+** but WITHOUT ANY WARRANTY; without even the implied warranty of
+** MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+** GNU Lesser General Public License for more details.
+**
+** You should have received a copy of the GNU Lesser General Public License
+** along with this program; if not, write to the Free Software
+** Foundation, Inc., 59 Temple Place - Suite 330, Boston, MA 02111-1307, USA.
+*/
+
+--------------------------------------------------------------------
+LAME
+--------------------------------------------------------------------
+/*
+ *	Interface to MP3 LAME encoding engine
+ *
+ *	Copyright (c) 1999 Mark Taylor
+ *
+ * This library is free software; you can redistribute it and/or
+ * modify it under the terms of the GNU Library General Public
+ * License as published by the Free Software Foundation; either
+ * version 2 of the License, or (at your option) any later version.
+ *
+ * This library is distributed in the hope that it will be useful,
+ * but WITHOUT ANY WARRANTY; without even the implied warranty of
+ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+ * Library General Public License for more details.
+ *
+ * You should have received a copy of the GNU Library General Public
+ * License along with this library; if not, write to the
+ * Free Software Foundation, Inc., 59 Temple Place - Suite 330,
+ * Boston, MA 02111-1307, USA.
+ */
+
+/* mark as copyright.  default=0 */
+
+--------------------------------------------------------------------
+mpg123
+--------------------------------------------------------------------
+/*
+	libmpg123: MPEG Audio Decoder library
+
+	copyright 1995-2023 by the mpg123 project
+	free software under the terms of the LGPL 2.1
+	see COPYING and AUTHORS files in distribution or http://mpg123.org
+*/
+
+--------------------------------------------------------------------
+FLAC
+--------------------------------------------------------------------
+/* libFLAC - Free Lossless Audio Codec library
+ * Copyright (C) 2000-2009  Josh Coalson
+ * Copyright (C) 2011-2016  Xiph.Org Foundation
+ *
+ * Redistribution and use in source and binary forms, with or without
+ * modification, are permitted provided that the following conditions
+ * are met:
+ *
+ * - Redistributions of source code must retain the above copyright
+ * notice, this list of conditions and the following disclaimer.
+ *
+ * - Redistributions in binary form must reproduce the above copyright
+ * notice, this list of conditions and the following disclaimer in the
+ * documentation and/or other materials provided with the distribution.
+ *
+ * - Neither the name of the Xiph.org Foundation nor the names of its
+ * contributors may be used to endorse or promote products derived from
+ * this software without specific prior written permission.
+ *
+ * THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+ * ``AS IS'' AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+ * LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+ * A PARTICULAR PURPOSE ARE DISCLAIMED.  IN NO EVENT SHALL THE FOUNDATION OR
+ * CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL,
+ * EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO,
+ * PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR
+ * PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF
+ * LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
+ * NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+ * SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+ */
+
+--------------------------------------------------------------------
+Vorbis
+--------------------------------------------------------------------
+/********************************************************************
+ *                                                                  *
+ * THIS FILE IS PART OF THE OggVorbis SOFTWARE CODEC SOURCE CODE.   *
+ * USE, DISTRIBUTION AND REPRODUCTION OF THIS LIBRARY SOURCE IS     *
+ * GOVERNED BY A BSD-STYLE SOURCE LICENSE INCLUDED WITH THIS SOURCE *
+ * IN 'COPYING'. PLEASE READ THESE TERMS BEFORE DISTRIBUTING.       *
+ *                                                                  *
+ * THE OggVorbis SOURCE CODE IS (C) COPYRIGHT 1994-2001             *
+ * by the Xiph.Org Foundation https://xiph.org/                     *
+
+ ********************************************************************
+
+ function: libvorbis codec headers
+
+ ********************************************************************/
+
+--------------------------------------------------------------------
+Opus
+--------------------------------------------------------------------
+/* Copyright (c) 2010-2011 Xiph.Org Foundation, Skype Limited
+   Written by Jean-Marc Valin and Koen Vos */
+
+/*
+   Redistribution and use in source and binary forms, with or without
+   modification, are permitted provided that the following conditions
+   are met:
+
+   - Redistributions of source code must retain the above copyright
+   notice, this list of conditions and the following disclaimer.
+
+   - Redistributions in binary form must reproduce the above copyright
+   notice, this list of conditions and the following disclaimer in the
+   documentation and/or other materials provided with the distribution.
+
+   THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+   ``AS IS'' AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+   LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+   A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER
+   OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL,
+   EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO,
+   PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR
+   PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF
+   LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
+   NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+   SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+*/
+
+--------------------------------------------------------------------
+zlib
+--------------------------------------------------------------------
+/* zlib.h -- interface of the 'zlib' general purpose compression library
+  version 1.3.2, February 17th, 2026
+
+  Copyright (C) 1995-2026 Jean-loup Gailly and Mark Adler
+
+  This software is provided 'as-is', without any express or implied
+  warranty.  In no event will the authors be held liable for any damages
+  arising from the use of this software.
+
+  Permission is granted to anyone to use this software for any purpose,
+  including commercial applications, and to alter it and redistribute it
+  freely, subject to the following restrictions:
+
+  1. The origin of this software must not be misrepresented; you must not
+     claim that you wrote the original software. If you use this software
+     in a product, an acknowledgment in the product documentation would be
+     appreciated but is not required.
+  2. Altered source versions must be plainly marked as such, and must not be
+     misrepresented as being the original software.
+  3. This notice may not be removed or altered from any source distribution.
+
+  Jean-loup Gailly        Mark Adler
+  jloup@gzip.org          madler@alumni.caltech.edu
+
+
+  The data format used by the zlib library is described by RFCs (Request for
+  Comments) 1950 to 1952 at https://datatracker.ietf.org/doc/html/rfc1950
+  (zlib format), rfc1951 (deflate format) and rfc1952 (gzip format).
+*/
+
+--------------------------------------------------------------------
+math-neon
+--------------------------------------------------------------------
+/*
+The MIT License (MIT)
+
+Copyright (c) 2015 Lachlan Tychsen-Smith (lachlan.ts@gmail.com)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+*/
+
+--------------------------------------------------------------------
+OpenSL ES (Khronos)
+--------------------------------------------------------------------
+/*
+ * Copyright (c) 2007-2009 The Khronos Group Inc.
+ *
+ * Permission is hereby granted, free of charge, to any person obtaining a copy of
+ * this software and /or associated documentation files (the "Materials "), to
+ * deal in the Materials without restriction, including without limitation the
+ * rights to use, copy, modify, merge, publish, distribute, sublicense, and/or
+ * sell copies of the Materials, and to permit persons to whom the Materials are
+ * furnished to do so, subject to
+ * the following conditions:
+ *
+ * The above copyright notice and this permission notice shall be included
+ * in all copies or substantial portions of the Materials.
+ *
+ * THE MATERIALS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ * IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ * FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ * AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ * LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ * OUT OF OR IN CONNECTION WITH THE MATERIALS OR THE USE OR OTHER DEALINGS IN THE
+ * MATERIALS.
+ *
+ * OpenSLES.h - OpenSL ES version 1.0.1
+ *
+ */
+
+--------------------------------------------------------------------
+vitaGL: stb_dxt
+--------------------------------------------------------------------
+ALTERNATIVE A - MIT License
+Copyright (c) 2017 Sean Barrett
+Permission is hereby granted, free of charge, to any person obtaining a copy of
+this software and associated documentation files (the "Software"), to deal in
+the Software without restriction, including without limitation the rights to
+use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies
+of the Software, and to permit persons to whom the Software is furnished to do
+so, subject to the following conditions:
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+------------------------------------------------------------------------------
+ALTERNATIVE B - Public Domain (www.unlicense.org)
+This is free and unencumbered software released into the public domain.
+Anyone is free to copy, modify, publish, use, compile, sell, or distribute this
+software, either in source code form or as a compiled binary, for any purpose,
+commercial or non-commercial, and by any means.
+In jurisdictions that recognize copyright laws, the author or authors of this
+software dedicate any and all copyright interest in the software to the public
+domain. We make this dedication for the benefit of the public at large and to
+the detriment of our heirs and successors. We intend this dedication to be an
+overt act of relinquishment in perpetuity of all present and future rights to
+this software under copyright law.
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN
+ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
+WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+------------------------------------------------------------------------------
+
+--------------------------------------------------------------------
+vitaGL: Zeus GLSL Preprocessor (avpe_glslpp)
+--------------------------------------------------------------------
+/*
+ * Zeus GLSL Preprocessor (avpe_glslpp) - small preprocessor for GLSL ES sources. ISC licence.
+ *
+ * Copyright (c) 2026 Zeus
+ *
+ * Permission to use, copy, modify, and/or distribute this software for any purpose with or without fee is hereby
+ * granted, provided that the above copyright notice and this permission notice appear in all copies.
+ * THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH REGARD TO THIS SOFTWARE INCLUDING ALL
+ * IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY SPECIAL, DIRECT,
+ * INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN
+ * AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR
+ * PERFORMANCE OF THIS SOFTWARE.
+ *
+ * Written from the public specifications: The OpenGL ES Shading Language 1.00 (rev. 17) section 3.4 and 3.00 section
+ * 3.4 "Preprocessor", and the macro replacement rules of ISO C99 6.10. No code from any other preprocessor.
+ *
+ * Structure: (1) clean(): line endings, continuations and comments are removed once; every logical line keeps its
+ * physical number. (2) every line is split into tokens that point into the cleaned text. (3) directives are executed;
+ * other lines are macro-expanded with a stack of token sources and written with the minimum number of spaces.
+ * All memory comes from one chain of blocks that is released at the end. No exceptions, no global state.
+ */
+
+--------------------------------------------------------------------
+OpenSL ES for PS Vita (AOSP)
+--------------------------------------------------------------------
+/*
+ * Copyright (C) 2010 The Android Open Source Project
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *      http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+ */
+
+Modified files / Ficheros modificados: port to PS Vita by Francisco Jose Garcia Garcia (frangarcj),
+Rinnegatamante, Alessio Tosto and Ivan Epifanov, commit b6cf949 (2026-04-23). Not modified by AVPE Evolution.
+
+--------------------------------------------------------------------
+so_util
+--------------------------------------------------------------------
+The MIT License (MIT)
+
+Copyright (C) 2022 Andy Nguyen
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+--------------------------------------------------------------------
+The original game / El juego original
+--------------------------------------------------------------------
+AVP: Evolution game software (c) 2013 Angry Mob Games. Alien and Predator elements (c) 2013 Twentieth
+Century Fox Film Corporation (now 20th Century Studios). Published by Fox Digital Entertainment.
+Named for information only: no permission or endorsement is implied. No game files are included. The program
+does contain short literal signatures of libunity.so (three of 32 bytes and one of 24) and addresses, used
+to recognise the exact version of the user's own copy.
+Se cita solo como informacion, sin afirmar que haya permiso o respaldo. No se incluyen archivos del juego. El
+programa si contiene firmas literales breves de libunity.so (tres de 32 bytes y una de 24) y direcciones, que
+sirven para reconocer la version exacta de la copia del usuario.
